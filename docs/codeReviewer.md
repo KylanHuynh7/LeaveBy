@@ -86,13 +86,9 @@ markdown too:
 
 ## Option C: Install in Codex (or Codex CLI)
 
-Codex reads an `AGENTS.md` file in the repo root as standing instructions.
-
-1. If the repo doesn't already have an `AGENTS.md`, create one at the repo
-   root. If it does, append this skill's content to it under a new
-   heading (e.g. `## DS3 Code Review Task`).
-2. Paste in everything below the "SKILL INSTRUCTIONS" divider.
-3. Ask Codex: "Run the DS3 code review task from AGENTS.md on this repo."
+Ask Codex: "Follow the instructions in docs/codeReviewer.md and review this
+repo." Don't paste this file into `AGENTS.md`, because Codex would then apply
+these read-only rules to every task.
 
 ## Tips
 

@@ -1,8 +1,11 @@
 # Infrastructure
 
-This folder is for deployment and cloud infrastructure configuration. Typical contents may include:
+Google Cloud deployment for LeaveBy:
 
-- AWS or GCP deployment scripts
-- Terraform, CloudFormation, or Deployment Manager files
-- service configuration for APIs, databases, and hosting
-- instructions for provisioning and deploying the project
+- **Cloud Run:** data collector, API and web app
+- **BigQuery:** transit data and arrival times
+- **Secret Manager:** the MTS key
+
+The Google Cloud project has not been created yet. Once it is, document here how to set up and deploy each part.
+
+Never put keys or service account files in this folder.

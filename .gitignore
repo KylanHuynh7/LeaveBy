@@ -15,16 +15,36 @@ venv/
 .env.local
 .env.*
 !.env.example
+*service-account*.json
+*service_account*.json
+*serviceAccount*.json
+*credentials*.json
+*key*.json
+*.pem
 
 # Data and generated artifacts
 data/*
 !data/README.md
+!data/raw/
+!data/processed/
+data/raw/*
+data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 results/*
 !results/.gitkeep
 models/*
 !models/.gitkeep
+
+# Data files saved outside data/
+*.pb
+*.pb.gz
+*.parquet
+*.zip
+notebooks/**/*.csv
+
+# Local code review report
+code_review.md
 
 # OS/editor files
 .DS_Store

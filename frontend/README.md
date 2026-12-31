@@ -1,8 +1,7 @@
 # Frontend
 
-This folder is for the UI/UX portion of the project. Typical contents may include:
+The LeaveBy web app: enter a stop, destination and class time, and get a leave-by time.
 
-- React, Vue, or plain HTML/CSS/JS code
-- static assets for dashboards or visualizations
-- frontend build configuration
-- a README describing how to run and deploy the web interface
+The team picks the framework in the Week 2 design doc. DS3 asks projects to move past Streamlit.
+
+Once it exists, document here how to run it locally and how to deploy it.
